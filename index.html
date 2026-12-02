@@ -1,0 +1,564 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Ayesha 💚</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Poppins:wght@300;400;500;600;700&family=Dancing+Script:wght@600;700&display=swap" rel="stylesheet">
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --pista: #dcebd0;
+  --light: #f2f7e9;
+  --cream: #fffdf3;
+  --green: #78966b;
+  --dark: #526b49;
+  --pink: #e9c6c4;
+}
+
+body {
+  min-height: 100vh;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #e6f0dc, #fffdf3, #d8e8cf);
+  color: var(--dark);
+  overflow-x: hidden;
+}
+
+.decor {
+  position: fixed;
+  z-index: 0;
+  opacity: .45;
+  pointer-events: none;
+  animation: float 5s ease-in-out infinite;
+}
+
+.d1 { top: 8%; left: 5%; font-size: 32px; }
+.d2 { top: 18%; right: 7%; font-size: 27px; animation-delay: 1s; }
+.d3 { bottom: 12%; left: 8%; font-size: 30px; animation-delay: 2s; }
+.d4 { bottom: 8%; right: 9%; font-size: 34px; animation-delay: 1.5s; }
+
+@keyframes float {
+  0%,100% { transform: translateY(0) rotate(-5deg); }
+  50% { transform: translateY(-17px) rotate(8deg); }
+}
+
+.container {
+  position: relative;
+  z-index: 1;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 25px 15px 100px;
+}
+
+.page {
+  display: none;
+  width: 100%;
+  max-width: 760px;
+  min-height: 470px;
+  padding: 45px 30px;
+  text-align: center;
+  background: rgba(255,253,243,.91);
+  border: 2px solid #d5e5c9;
+  border-radius: 30px;
+  box-shadow: 0 15px 45px rgba(91,119,77,.13);
+  animation: appear .7s ease;
+}
+
+.page.active {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+@keyframes appear {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+h1 {
+  font-family: 'Pacifico', cursive;
+  font-size: clamp(34px, 7vw, 55px);
+  color: #78966b;
+  margin: 15px 0;
+}
+
+h2 {
+  font-family: 'Dancing Script', cursive;
+  font-size: clamp(32px, 6vw, 43px);
+  color: #78966b;
+  margin-bottom: 20px;
+}
+
+p {
+  font-size: 16px;
+  line-height: 1.9;
+  max-width: 590px;
+  margin: 10px auto;
+  color: #65775d;
+}
+
+.small-title {
+  letter-spacing: 4px;
+  font-size: 12px;
+  color: #9aab83;
+  font-weight: 600;
+}
+
+.flower {
+  font-size: 48px;
+  margin: 10px;
+  animation: flower 3s ease-in-out infinite;
+}
+
+@keyframes flower {
+  50% { transform: rotate(12deg) scale(1.1); }
+}
+
+.heart {
+  font-size: 65px;
+  color: #a9c69a;
+  animation: beat 1.3s infinite;
+}
+
+@keyframes beat {
+  50% { transform: scale(1.2); }
+}
+
+.card {
+  background: #edf4e5;
+  border: 1px solid #d4e4c9;
+  border-radius: 22px;
+  padding: 22px;
+  margin: 12px auto;
+  max-width: 570px;
+  width: 100%;
+}
+
+.quote {
+  font-family: 'Dancing Script', cursive;
+  font-size: 27px;
+  color: #718e63;
+  line-height: 1.6;
+}
+
+.btn {
+  border: none;
+  background: #91ad80;
+  color: white;
+  padding: 12px 25px;
+  border-radius: 30px;
+  font-family: 'Poppins', sans-serif;
+  font-size: 14px;
+  cursor: pointer;
+  margin: 8px;
+  transition: .3s;
+  box-shadow: 0 5px 13px #91ad8040;
+}
+
+.btn:hover {
+  background: #6f8e61;
+  transform: translateY(-3px);
+}
+
+.navigation {
+  position: fixed;
+  bottom: 18px;
+  left: 0;
+  width: 100%;
+  z-index: 5;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+}
+
+#pageNumber {
+  color: #718e63;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.cake {
+  position: relative;
+  width: 210px;
+  height: 180px;
+  margin: 35px auto 20px;
+}
+
+.cake-top {
+  position: absolute;
+  top: 45px;
+  left: 15px;
+  width: 180px;
+  height: 48px;
+  background: #dcebd0;
+  border-radius: 50%;
+  border: 3px solid #b4cba5;
+  z-index: 2;
+}
+
+.cake-middle {
+  position: absolute;
+  top: 68px;
+  left: 15px;
+  width: 180px;
+  height: 60px;
+  background: #a9c69a;
+  border-radius: 0 0 20px 20px;
+}
+
+.cake-bottom {
+  position: absolute;
+  top: 120px;
+  left: 0;
+  width: 210px;
+  height: 45px;
+  background: #e8e4ca;
+  border-radius: 0 0 25px 25px;
+  border-bottom: 6px solid #c4d5ae;
+}
+
+.candle {
+  position: absolute;
+  top: 4px;
+  left: 99px;
+  width: 12px;
+  height: 43px;
+  background: repeating-linear-gradient(45deg,#fff 0 5px,#b3c99e 5px 10px);
+  border-radius: 5px;
+  z-index: 3;
+}
+
+.flame {
+  position: absolute;
+  top: -20px;
+  left: 96px;
+  width: 18px;
+  height: 23px;
+  background: #f3c978;
+  border-radius: 50% 50% 50% 0;
+  transform: rotate(45deg);
+  animation: flicker .6s infinite alternate;
+}
+
+@keyframes flicker {
+  to { transform: rotate(35deg) scale(.85); }
+}
+
+.flower-row {
+  font-size: 28px;
+  margin: 12px;
+  letter-spacing: 8px;
+}
+
+.photo-frame {
+  border: 3px dashed #a8c397;
+  background: #f2f7e9;
+  border-radius: 25px;
+  padding: 30px;
+  margin: 15px;
+  max-width: 500px;
+}
+
+.reveal {
+  display: none;
+  margin-top: 20px;
+  animation: appear .8s ease;
+}
+
+.reveal.show {
+  display: block;
+}
+
+.final-sign {
+  font-family: 'Dancing Script', cursive;
+  font-size: 30px;
+  color: #78966b;
+  margin-top: 25px;
+}
+
+.music-btn {
+  position: fixed;
+  top: 15px;
+  right: 15px;
+  z-index: 10;
+  background: #fffdf3;
+  border: 1px solid #c8dabc;
+  color: #718e63;
+  padding: 10px 15px;
+  border-radius: 25px;
+  cursor: pointer;
+}
+</style>
+</head>
+
+<body>
+
+<div class="decor d1">🌿</div>
+<div class="decor d2">🌸</div>
+<div class="decor d3">🍃</div>
+<div class="decor d4">🌼</div>
+
+<button class="music-btn" onclick="toggleMusic()" id="musicBtn">
+♫ Music Off
+</button>
+
+<div class="container">
+
+<!-- PAGE 1 -->
+<section class="page active">
+  <div class="small-title">A LITTLE CELEBRATION OF YOU</div>
+  <div class="heart">♥</div>
+  <h1>Happy Birthday<br>Ayesha!</h1>
+  <p>Today is all about celebrating someone truly special.</p>
+  <div class="flower-row">🌷 🌿 🌷</div>
+  <p>May your day be filled with happiness, love and beautiful surprises.</p>
+</section>
+
+<!-- PAGE 2 -->
+<section class="page">
+  <div class="flower">🌸</div>
+  <h2>A Beautiful Day for You</h2>
+  <p>Some days are special, and some people make every day special.</p>
+  <div class="card">
+    <p class="quote">"May your birthday be as lovely and wonderful as your heart."</p>
+  </div>
+  <div class="flower-row">🌼 🍃 🌼</div>
+</section>
+
+<!-- PAGE 3 -->
+<section class="page">
+  <h2>A Little Birthday Treat</h2>
+  <p>A sweet celebration for a sweet person!</p>
+  <div class="cake">
+    <div class="flame"></div>
+    <div class="candle"></div>
+    <div class="cake-top"></div>
+    <div class="cake-middle"></div>
+    <div class="cake-bottom"></div>
+  </div>
+  <p>May life always bring you sweetness and lovely moments. 🎂</p>
+</section>
+
+<!-- PAGE 4 -->
+<section class="page">
+  <div class="flower">🌿</div>
+  <h2>Birthday Wishes</h2>
+  <div class="card">
+    <p>May every morning bring you hope, every day bring you a reason to smile, and every year bring you closer to your dreams.</p>
+    <p>May you always find peace in your heart, happiness in little things and kindness wherever you go.</p>
+  </div>
+  <div class="flower-row">🌸 🌼 🌸</div>
+</section>
+
+<!-- PAGE 5 -->
+<section class="page">
+  <h2>To My Lovely Friend</h2>
+  <div class="heart">♡</div>
+  <div class="card">
+    <p>Friendship makes life more beautiful, and having a friend like you is something to be thankful for.</p>
+    <p>I hope our friendship keeps growing with laughter, trust, care and countless beautiful memories.</p>
+  </div>
+</section>
+
+<!-- PAGE 6 -->
+<section class="page">
+  <div class="flower">🌷</div>
+  <h2>Things I Wish for You</h2>
+  <div class="card">
+    <p>🌿 A heart that always feels peaceful.</p>
+    <p>🌸 Dreams that turn into reality.</p>
+    <p>🌼 People who truly care about you.</p>
+    <p>🍃 A life full of beautiful memories.</p>
+    <p>💚 Endless reasons to smile.</p>
+  </div>
+</section>
+
+<!-- PAGE 7 -->
+<section class="page">
+  <h2>A Few Words About You</h2>
+  <div class="photo-frame">
+    <div class="flower">🌸</div>
+    <p class="quote">Kindness looks beautiful on you.</p>
+    <p>You deserve appreciation, respect and all the happiness this world has to offer.</p>
+    <div class="flower">🌼</div>
+  </div>
+</section>
+
+<!-- PAGE 8 -->
+<section class="page">
+  <div class="flower">🍃</div>
+  <h2>A Little Surprise!</h2>
+  <p>There is a special birthday message waiting for you.</p>
+  <button class="btn" onclick="showSurprise()">Open Your Surprise ✨</button>
+  <div class="reveal" id="surprise">
+    <div class="card">
+      <p class="quote">"Never stop being the wonderful person you are. The world is better with your kindness in it."</p>
+      <div class="flower-row">🌷 💚 🌷</div>
+    </div>
+  </div>
+</section>
+
+<!-- PAGE 9 -->
+<section class="page">
+  <h2>Make Beautiful Memories</h2>
+  <div class="flower">🌼</div>
+  <div class="card">
+    <p>May this new chapter of your life bring new adventures, unforgettable moments and countless reasons to be grateful.</p>
+    <p>Keep dreaming, keep growing and keep shining in your own beautiful way.</p>
+  </div>
+  <div class="flower-row">🌿 🌸 🌿</div>
+</section>
+
+<!-- PAGE 10 -->
+<section class="page">
+  <div class="flower">🌷</div>
+  <h2>One Last Wish</h2>
+  <p class="quote">May your life always bloom like a beautiful garden.</p>
+  <div class="heart">♥</div>
+  <h1 style="font-size:34px;">Happy Birthday<br>Ayesha!</h1>
+  <p>Stay happy, stay blessed and always keep smiling.</p>
+  <div class="flower-row">🌸 🌿 🌼</div>
+  <div class="final-sign">With lots of love 💚</div>
+</section>
+
+</div>
+
+<div class="navigation">
+  <button class="btn" onclick="changePage(-1)">← Back</button>
+  <span id="pageNumber">1 / 10</span>
+  <button class="btn" onclick="changePage(1)">Next →</button>
+</div>
+
+<script>
+let currentPage = 0;
+const pages = document.querySelectorAll(".page");
+
+function changePage(direction) {
+  pages[currentPage].classList.remove("active");
+
+  currentPage += direction;
+
+  if (currentPage < 0) currentPage = 0;
+  if (currentPage >= pages.length) currentPage = pages.length - 1;
+
+  pages[currentPage].classList.add("active");
+  document.getElementById("pageNumber").textContent =
+    (currentPage + 1) + " / " + pages.length;
+
+  playClickSound();
+}
+
+function showSurprise() {
+  document.getElementById("surprise").classList.add("show");
+  playClickSound();
+}
+
+/* Button click sound */
+let audioContext;
+
+function playClickSound() {
+  try {
+    audioContext = audioContext || new (window.AudioContext || window.webkitAudioContext)();
+    if (audioContext.state === "suspended") audioContext.resume();
+
+    const oscillator = audioContext.createOscillator();
+    const gain = audioContext.createGain();
+
+    oscillator.connect(gain);
+    gain.connect(audioContext.destination);
+
+    oscillator.frequency.value = 650;
+    gain.gain.setValueAtTime(0.08, audioContext.currentTime);
+    gain.gain.exponentialRampToValueAtTime(0.001, audioContext.currentTime + 0.12);
+
+    oscillator.start();
+    oscillator.stop(audioContext.currentTime + 0.12);
+  } catch(e) {}
+}
+
+/* Birthday instrumental melody */
+let musicPlaying = false;
+let musicTimer;
+let noteIndex = 0;
+
+const notes = [
+  392,392,440,392,523,494,
+  392,392,440,392,587,523,
+  392,392,784,659,523,494,440,
+  698,698,659,523,587,523
+];
+
+function playNote() {
+  if (!musicPlaying) return;
+
+  try {
+    audioContext = audioContext || new (window.AudioContext || window.webkitAudioContext)();
+    if (audioContext.state === "suspended") audioContext.resume();
+
+    const osc = audioContext.createOscillator();
+    const gain = audioContext.createGain();
+
+    osc.type = "sine";
+    osc.frequency.value = notes[noteIndex];
+
+    gain.gain.setValueAtTime(0.10, audioContext.currentTime);
+    gain.gain.exponentialRampToValueAtTime(0.001, audioContext.currentTime + 0.35);
+
+    osc.connect(gain);
+    gain.connect(audioContext.destination);
+
+    osc.start();
+    osc.stop(audioContext.currentTime + 0.36);
+
+    noteIndex = (noteIndex + 1) % notes.length;
+  } catch(e) {}
+}
+
+function toggleMusic() {
+  musicPlaying = !musicPlaying;
+
+  const button = document.getElementById("musicBtn");
+
+  if (musicPlaying) {
+    button.textContent = "♫ Music On";
+    playNote();
+    musicTimer = setInterval(playNote, 420);
+  } else {
+    button.textContent = "♫ Music Off";
+    clearInterval(musicTimer);
+  }
+}
+
+/* Sound on other button clicks */
+document.querySelectorAll("button").forEach(button => {
+  if (button.id !== "musicBtn") {
+    button.addEventListener("click", playClickSound);
+  }
+});
+</script>
+
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
